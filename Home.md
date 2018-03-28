@@ -5,3 +5,11 @@
         Log.d("kk-->>",text.toString())
         tvName?.text=cursor?.getString(cursor?.getColumnIndexOrThrow("NAME")!!)
 `}`
+
+
+`override fun newView(p0: Context?, p1: Cursor?, parent: ViewGroup?): View`
+`{`
+
+      return LayoutInflater.from(contextz).inflate(R.layout.cursor_row, parent, false);
+
+`}`
