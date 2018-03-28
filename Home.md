@@ -40,7 +40,7 @@ override fun newView(p0: Context?, p1: Cursor?, parent: ViewGroup?): View
 
 * The Best Part of Cursor Adapter is SwapCursor/ Change Cursor
 Usually if we wants to fetch data from sqlite database we fire sqlquery and parse data and than set to previous list and we have to refresh our list every time but changeCursor and SwapCursor Make it more efficient by passing new cursor to previous cursor.
-* ### Change Cursor -
+## Change Cursor -
 * In Channge Cursor it swaps new cursor with old cursor and than closes old cursor.and than update listview, so dont use it with cursorLoader
 
 // Switch to new cursor and update contents of ListView
@@ -58,7 +58,7 @@ public void changeCursor(Cursor cursor)`
         }
 }
 ```
-* ### Swap Cursor
+## Swap Cursor
 
 You don’t have to open and close the Cursor yourself, the loader will do this for you. This is the most important reason why you have to use swapCursor, it doesn’t close the Cursor when you swap it with another Cursor.
 ```
