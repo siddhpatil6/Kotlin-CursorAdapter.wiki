@@ -27,7 +27,9 @@ override fun bindView(view: View?, p1: Context?, cursor: Cursor?)
 ```
 
 <br>
-* it will be called upto the times number of items we have, suppose we have list of 11 items on screen. In this case it will be called 11 times and this view will be reused whenever we scroll the list.
+
+* it will be called newView Method up to the time's, the number of items we have, suppose we have the list of 11 items on the screen. In this case it will be called 11 times and this view will be reused whenever we scroll the list.
+
 
 ```
 override fun newView(p0: Context?, p1: Cursor?, parent: ViewGroup?): View
